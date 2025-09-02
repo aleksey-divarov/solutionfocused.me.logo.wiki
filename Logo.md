@@ -1,2 +1,2 @@
 ![alt](url)
-<img width="650" height="74" alt="SolutionFocused Me Logo" src="https://github.com/user-attachments/assets/0ba9f04a-48d1-4923-83d8-2b44cd4feac0" />
+<img width="650" height="74" alt="solution_focused_me_transparent" src="https://github.com/user-attachments/assets/9be85c44-a98e-4ec8-a283-327fac0bb0f1" />
